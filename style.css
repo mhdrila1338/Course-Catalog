@@ -1,0 +1,220 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background: #667eea;
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffdd57;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 20px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Number of Courses */
+.numberOfCourses {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #444;
+  animation: fadeInUp 1.5s ease;
+}
+
+/* Search Section */
+.search {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search input {
+  padding: 12px 15px;
+  width: 300px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 1rem;
+}
+
+.search input:focus {
+  border-color: #667eea;
+  box-shadow: 0px 0px 8px rgba(102, 126, 234, 0.3);
+}
+
+.search button {
+  padding: 12px 18px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.searchBtn {
+  background: #667eea;
+  color: white;
+}
+
+.searchBtn:hover {
+  background: #4a5edc;
+}
+
+.clearBtn {
+  background: #f44336;
+  color: white;
+}
+
+.clearBtn:hover {
+  background: #d32f2f;
+}
+
+/* Course Container */
+#Course-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+  margin: 40px 20px;
+  animation: fadeIn 2s ease;
+}
+
+/* Course Card */
+.Course_Card {
+  background: white;
+  padding: 20px;
+  width: 280px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: scaleUp 0.7s ease;
+}
+
+.Course_Card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.Course_Card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #667eea;
+}
+
+.Course_Card p {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Top Rated Section */
+.topRatedCourse {
+  text-align: center;
+  padding: 30px;
+  background: #f1f5ff;
+  border-radius: 12px;
+  margin: 40px 20px;
+  animation: fadeInUp 1.5s ease;
+}
+
+.topRatedCourse h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.TopRatedCourseContent {
+  display: flex;
+  justify-content: center;
+}
+
+/* Footer */
+footer {
+  background: #667eea;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 12px 12px 0 0;
+}
+
+.footer-content p {
+  margin: 5px 0;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

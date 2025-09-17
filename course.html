@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Catalog</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="course.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">EduCatalog</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#Course-container">Courses</a></li>
+            <li><a href="#top-rated">Top Rated</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- heading -->
+    <header>
+        <div class="header">
+            <h1>📚 Course Catalog</h1>
+            <p>Learn new skills & boost your career</p>
+        </div>
+    </header>
+
+    <!-- Course Count -->
+    <section class="numberOfCourses">
+        <h3>
+            Total Courses : <span class="noCourses"></span>
+        </h3>
+    </section>
+
+    <!-- Search -->
+    <section class="search">
+        <input type="text" class="searchInput" placeholder="🔍 Search Course" id="search">
+        <button class="searchBtn">Search</button>
+        <button class="clearBtn">Clear</button>
+    </section>
+
+    <!-- Courses -->
+    <section id="Course-container"></section>
+
+    <!-- Top Rated -->
+    <section class="topRatedCourse" id="top-rated">
+        <h2 class="header">⭐ Top Rated Course</h2>
+        <span class="TopRatedCourseContent"></span>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <p>© 2025 EduCatalog. All rights reserved.</p>
+            <p>Contact: 123-456-7890 |</p>
+        </div>
+    </footer>
+</body>
+
+</html>
